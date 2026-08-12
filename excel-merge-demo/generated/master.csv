@@ -1,0 +1,11 @@
+Device Tag,Panel,In Sheets,IO Addresses,# IO,Voltage (V),Current (A),Heat (W),Description
+-A1,PANEL-A,"heat_calc, load_calc",,0,24.0,0.8,5.0,
+-B1,PANEL-A,io_list,%I0.0,1,,,,Infeed proximity sensor
+-B2,PANEL-A,io_list,%I0.1,1,,,,Tank level switch
+-B3,PANEL-B,"heat_calc, io_list, load_calc",%IW64,1,24.0,0.05,1.0,Line pressure xmtr
+-H1,PANEL-A,"heat_calc, io_list, load_calc",%Q0.1,1,240.0,2.1,0.0,Panel heater
+-K1,PANEL-A,"heat_calc, io_list, load_calc",%Q0.0,1,24.0,0.2,3.0,Pump contactor
+-K2,PANEL-B,"heat_calc, io_list, load_calc",%Q0.0,1,24.0,0.2,3.0,Fan contactor
+-M1,PANEL-B,"heat_calc, io_list, load_calc",%Q0.0,1,480.0,12.0,45.0,Conveyor VFD run
+-S1,PANEL-A,io_list,%I0.2,1,,,,"E-stop, main"
+-T1,PANEL-A,"heat_calc, load_calc",,0,120.0,3.0,18.0,
